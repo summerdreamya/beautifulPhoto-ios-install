@@ -2,12 +2,15 @@
 
 「美好时光」是一款记录孩子成长的家庭相册 App。安装包需要用自己的 Apple ID 签名。下面两种方式选一种即可，免费签名每次有效 **7 天**。
 
+> **2026-12-19 实测通过**　如果搜不到 LocalDevVPN，请看 [用 SideStore 和 WireGuard 安装美好时光](./sidestore-wireguard/README.md)。从 Windows 安装、手机配置到首次刷新都有步骤，另附[覆盖更新](./sidestore-wireguard/README.md#覆盖更新)和[常见报错](./sidestore-wireguard/README.md#遇到报错)。
+
 | 你想怎么用 | 选哪种方式 | 到期前怎么续签 |
 | --- | --- | --- |
 | 电脑已有爱思助手，想先装上试试 | [爱思助手](#爱思助手安装) | 连电脑重新签名并安装 |
-| 想以后在手机上续签 | [SideStore](#sidestore-安装) | 手机连 Wi-Fi 和 LocalDevVPN，可后台尝试续签，也可手动刷新 |
+| 手机能下载 WireGuard | [SideStore + WireGuard](./sidestore-wireguard/README.md) | 手机连 Wi-Fi，开启 SideStore 隧道，在 My Apps 刷新 |
+| 手机已有 LocalDevVPN | [SideStore + LocalDevVPN](#sidestore-安装) | 手机连 Wi-Fi 和 LocalDevVPN，可后台尝试续签，也可手动刷新 |
 
-**先准备安装包**。美好时光需要 iOS 15.1 或更高版本。在[主仓库的 Releases](https://github.com/summerdreamya/beautifulPhoto/releases/latest) 下载 `beautifulphoto-<版本>.ipa`（例如 `beautifulphoto-2.6.3.ipa`）。主仓库是私有的，打不开时请向维护者索取 IPA 文件。`.apk` 是安卓版。
+**先准备安装包**。美好时光需要 iOS 15.1 或更高版本。在[主仓库的 Releases](https://github.com/summerdreamya/beautifulPhoto/releases/latest) 下载 `beautifulphoto-<版本>.ipa`（例如 `beautifulphoto-2.7.0.ipa`）。主仓库是私有的，打不开时请向维护者索取 IPA 文件。`.apk` 是安卓版。
 
 **手机上已有美好时光？** 换安装方式或更新前，先在「我的 → 备份」导出数据，保存到 App 之外。确认新版本能正常读取照片和记录后再处理旧版。
 
@@ -77,7 +80,7 @@
 
 这个 VPN 只在手机本机内部用，不会把流量转到别的地方。以后用 SideStore **安装、更新、续签时都要先打开它**，平时可以关掉。
 
-> 中国区 App Store 如果搜不到 LocalDevVPN，先停在这一步，不要随便装同名的其他 App。
+> 如果搜不到 LocalDevVPN，请改用 [WireGuard 方案](./sidestore-wireguard/README.md)。只需选择一种连接方式。
 
 ## 第三步：用 iloader 把 SideStore 装到手机上
 
